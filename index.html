@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="theme-color" content="#15111c" />
+    <script>
+      try {
+        if (localStorage.getItem("just_forfun_theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#ffd83d";
+        }
+      } catch {
+        // 저장소가 차단된 환경에서는 기본 다크 테마로 시작한다.
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&amp;family=Jua&amp;display=swap" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="운세, 맛집, TMI, 딜레마까지. 그냥 재미로 하루 한 번!" />
+    <!-- 카카오톡 같은 곳에 링크를 보냈을 때 나오는 미리보기 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://just-forfun.vercel.app/" />
+    <meta property="og:title" content="그냥 뭐하지?" />
+    <meta property="og:description" content="운세, 맛집, TMI, 딜레마까지. 그냥 재미로 하루 한 번!" />
+    <meta property="og:image" content="https://just-forfun.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>그냥 뭐하지?</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
